@@ -16,7 +16,6 @@ ikea = IkeaApiWrapper("pl", "pl")
 search_results = []
 
 PRODUCT_GAP = 1.0
-# DUPLICATE_GAP = PRODUCT_GAP
 ROOT_CART_COLLECTION_NAME = "Ikea_cart"
 IKEA_CART_URL_PREFIX = "https://www.ikea.com/{country}/{language}/favourites/receive-share/"
 LOCALE_CURRENCY_MAP = {
