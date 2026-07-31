@@ -30,3 +30,22 @@ blender --command extension build
 * Set your country code (e.g., 'ie' for Ireland, 'fr' for France)
 * Set your language code (e.g., 'en' for English, 'fr' for French)
 * The current region and language will be displayed in the IKEA Browser panel
+
+# Bulk Cart Import
+The addon now splits the sidebar into separate panels for single-item search/import, cart import, and cart tools.
+
+Paste an IKEA share/cart link into the text box, choose whether to include instanced duplicates, and click `Import Cart`.
+
+Unavailable products are skipped and reported, imported products are organized under a root `Ikea_cart` collection, and each product gets its own subcollection inside that root.
+
+You can also choose to place all imported products at world origin, or space them apart by a configurable offset distance.
+
+When duplicate mode is enabled, the addon creates linked copies inside each product collection instead of offset control empties.
+
+The cart tools panel also includes scene-level tools:
+
+* Generate a cart link from all IKEA models currently in the scene.
+* Open the generated cart link with a button.
+* Sum the total price for all IKEA models currently in the scene, grouped by locale/currency.
+* Generate a cart link for items that failed to download, so you can search for alternatives.
+* Open the failed-items cart link with a button.
