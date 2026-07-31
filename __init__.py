@@ -16,7 +16,7 @@ ikea = IkeaApiWrapper("pl", "pl")
 search_results = []
 
 PRODUCT_GAP = 1.0
-DUPLICATE_GAP = PRODUCT_GAP
+# DUPLICATE_GAP = PRODUCT_GAP
 ROOT_CART_COLLECTION_NAME = "Ikea_cart"
 IKEA_CART_URL_PREFIX = "https://www.ikea.com/{country}/{language}/favourites/receive-share/"
 LOCALE_CURRENCY_MAP = {
@@ -381,7 +381,7 @@ class IkeaCartImportOperator(bpy.types.Operator):
                         product_collection,
                         imported_objects,
                         quantity,
-                        Vector((0.0, DUPLICATE_GAP, 0.0)),
+                        Vector((0.0, PRODUCT_GAP, 0.0)),
                     )
 
                 imported_count += 1
