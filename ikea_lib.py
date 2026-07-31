@@ -233,8 +233,8 @@ if __name__ == "__main__":
     import argparse
 
     parser = argparse.ArgumentParser()
-    parser.add_argument("-c", "--country", default="ie")
-    parser.add_argument("-l", "--language", default="en")
+    parser.add_argument("-c", "--country", default="pl")
+    parser.add_argument("-l", "--language", default="pl")
     parser.add_argument("-v", "--verbose", action="store_true")
     subparsers = parser.add_subparsers(dest="cmd")
     search_parser = subparsers.add_parser("search")
