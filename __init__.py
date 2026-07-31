@@ -12,10 +12,10 @@ from .ikea_lib import IkeaApiWrapper, IkeaException
 
 log = logging.getLogger(__name__)
 thumbs = bpy.utils.previews.new()
-ikea = IkeaApiWrapper("ie", "en")
+ikea = IkeaApiWrapper("pl", "pl")
 search_results = []
 
-PRODUCT_GAP = 3.0
+PRODUCT_GAP = 1.0
 DUPLICATE_GAP = PRODUCT_GAP
 ROOT_CART_COLLECTION_NAME = "Ikea_cart"
 IKEA_CART_URL_PREFIX = "https://www.ikea.com/{country}/{language}/favourites/receive-share/"
@@ -298,8 +298,8 @@ def _init(self, context):
 
 class IkeaBrowserPreferences(bpy.types.AddonPreferences):
     bl_idname = __package__
-    country: bpy.props.StringProperty(name="Country", default="ie", update=_init)  # type: ignore
-    language: bpy.props.StringProperty(name="Language", default="en", update=_init)  # type: ignore
+    country: bpy.props.StringProperty(name="Country", default="pl", update=_init)  # type: ignore
+    language: bpy.props.StringProperty(name="Language", default="pl", update=_init)  # type: ignore
     debug: bpy.props.BoolProperty(name="Debug", default=False, update=_init)  # type: ignore
 
     def draw(self, context):
