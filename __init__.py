@@ -20,8 +20,9 @@ PRODUCT_GAP = 1.0
 ROOT_CART_COLLECTION_NAME = "Ikea_cart"
 IKEA_CART_URL_PREFIX = "https://www.ikea.com/{country}/{language}/favourites/receive-share/"
 LOCALE_CURRENCY_MAP = {
-    "ie": "EUR",
+    # "ie": "EUR",
     "pl": "PLN",
+    "ie": "EUR",
 }
 
 
