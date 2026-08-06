@@ -10,7 +10,7 @@ from .ikea_lib import IkeaApiWrapper, IkeaException
 
 log = logging.getLogger(__name__)
 thumbs = bpy.utils.previews.new()
-ikea = IkeaApiWrapper("pl", "pl")
+ikea = IkeaApiWrapper("ie", "en")
 search_results = []
 
 
@@ -96,8 +96,8 @@ def _init(self, context):
 
 class IkeaBrowserPreferences(bpy.types.AddonPreferences):
     bl_idname = __package__
-    country: bpy.props.StringProperty(name="Country", default="pl", update=_init)  # type: ignore
-    language: bpy.props.StringProperty(name="Language", default="pl", update=_init)  # type: ignore
+    country: bpy.props.StringProperty(name="Country", default="ie", update=_init)  # type: ignore
+    language: bpy.props.StringProperty(name="Language", default="en", update=_init)  # type: ignore
     debug: bpy.props.BoolProperty(name="Debug", default=False, update=_init)  # type: ignore
 
     def draw(self, context):
