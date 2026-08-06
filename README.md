@@ -42,6 +42,10 @@ You can also choose to place all imported products at world origin, or space the
 
 When duplicate mode is enabled, the addon creates linked copies inside each product collection instead of offset control empties.
 
+After the cart is imported, you can optionally apply an IKEA configurator JSON file with the `Apply Configurator JSON` button in the cart panel. The file picker accepts the format described in `details.md`, and the addon matches entries to imported objects by `ikeaItemNo`.
+
+If the JSON contains more entries than the scene, or the scene contains more imported objects than the JSON, the extras are ignored.
+
 The cart tools panel also includes scene-level tools:
 
 * Generate a cart link from all IKEA models currently in the scene.

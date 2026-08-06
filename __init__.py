@@ -123,8 +123,11 @@ class IkeaImportOperator(bpy.types.Operator):
             return {"CANCELLED"}
 
         try:
-            _, imported_objects = _import_ikea_model(self.itemNo, self.itemName)
+            itemName, imported_objects = _import_ikea_model(self.itemNo, self.itemName)
+            cart_import._tag_model_instance(imported_objects, f"{self.itemNo}:{imported_objects[0].as_pointer()}")
             cart_import._move_root_objects(imported_objects, bpy.context.scene.cursor.location)
+            root_collection = cart_import._get_or_create_collection(cart_import.ROOT_CART_COLLECTION_NAME)
+            cart_import._create_product_collection(root_collection, self.itemNo, itemName, imported_objects)
         except IkeaException as e:
             self.report({"ERROR"}, str(e))
         return {"FINISHED"}
